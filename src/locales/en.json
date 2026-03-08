@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Premium Export Products",
+    "subtitle": "Professional Export · Quality Assurance · Global Delivery",
+    "cta": "Browse Products"
+  },
+  "products": {
+    "title": "Product Showcase",
+    "subtitle": "Premium products to meet global market demands",
+    "category": "Category",
+    "all": "All",
+    "electronics": "Electronics",
+    "clothing": "Clothing & Textiles",
+    "home": "Home & Garden",
+    "machinery": "Machinery",
+    "price": "Price",
+    "moq": "MOQ",
+    "inquiry": "Inquiry",
+    "details": "View Details",
+    "features": "Features",
+    "specifications": "Specifications"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "We are a professional foreign trade enterprise dedicated to providing quality products and services to global customers",
+    "years": "Years Experience",
+    "countries": "Countries Served",
+    "products_count": "Product Categories",
+    "clients": "Happy Clients"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "submit": "Submit",
+    "address": "Address",
+    "working_hours": "Working Hours"
+  },
+  "admin": {
+    "title": "Product Management",
+    "add_product": "Add Product",
+    "edit_product": "Edit Product",
+    "delete_product": "Delete Product",
+    "product_name": "Product Name",
+    "product_name_en": "Product Name (EN)",
+    "description": "Description",
+    "description_en": "Description (EN)",
+    "category": "Category",
+    "price": "Price",
+    "moq": "MOQ",
+    "image": "Product Image",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm_delete": "Are you sure to delete this product?"
+  },
+  "common": {
+    "loading": "Loading...",
+    "no_data": "No Data",
+    "success": "Success",
+    "error": "Error",
+    "language": "Language"
+  }
+}

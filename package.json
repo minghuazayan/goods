@@ -1,0 +1,19 @@
+{
+  "name": "foreign-trade-products",
+  "version": "1.0.0",
+  "description": "外贸商品展示网站 - Foreign Trade Products Display",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vue-i18n": "^9.9.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}

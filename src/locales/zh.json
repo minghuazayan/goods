@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "首页",
+    "products": "产品中心",
+    "about": "关于我们",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "title": "优质外贸商品",
+    "subtitle": "专业出口 · 品质保证 · 全球配送",
+    "cta": "浏览产品"
+  },
+  "products": {
+    "title": "产品展示",
+    "subtitle": "精选优质商品，满足全球市场需求",
+    "category": "分类",
+    "all": "全部",
+    "electronics": "电子产品",
+    "clothing": "服装纺织",
+    "home": "家居用品",
+    "machinery": "机械设备",
+    "price": "价格",
+    "moq": "起订量",
+    "inquiry": "询价",
+    "details": "查看详情",
+    "features": "产品特点",
+    "specifications": "规格参数"
+  },
+  "about": {
+    "title": "关于我们",
+    "description": "我们是一家专业的外贸企业，致力于为全球客户提供优质的产品和服务",
+    "years": "年行业经验",
+    "countries": "服务国家",
+    "products_count": "产品种类",
+    "clients": "合作客户"
+  },
+  "contact": {
+    "title": "联系我们",
+    "name": "姓名",
+    "email": "邮箱",
+    "phone": "电话",
+    "message": "留言",
+    "submit": "提交",
+    "address": "地址",
+    "working_hours": "工作时间"
+  },
+  "admin": {
+    "title": "商品管理",
+    "add_product": "添加商品",
+    "edit_product": "编辑商品",
+    "delete_product": "删除商品",
+    "product_name": "商品名称",
+    "product_name_en": "商品名称(英文)",
+    "description": "商品描述",
+    "description_en": "商品描述(英文)",
+    "category": "商品分类",
+    "price": "价格",
+    "moq": "起订量",
+    "image": "商品图片",
+    "save": "保存",
+    "cancel": "取消",
+    "confirm_delete": "确认删除此商品吗？"
+  },
+  "common": {
+    "loading": "加载中...",
+    "no_data": "暂无数据",
+    "success": "操作成功",
+    "error": "操作失败",
+    "language": "语言"
+  }
+}
